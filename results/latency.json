@@ -1,0 +1,57 @@
+{
+ "KineMixer": {
+  "parameters": 73853,
+  "median_ms": 0.193,
+  "p95_ms": 0.304
+ },
+ "M2FlightNet (selected)": {
+  "parameters": 1708034,
+  "median_ms": 2.869,
+  "p95_ms": 3.687
+ },
+ "IDEA-FastTEN (position)": {
+  "parameters": 3277108,
+  "median_ms": 6.432,
+  "p95_ms": 7.598
+ },
+ "Transformer": {
+  "parameters": 599427,
+  "median_ms": 2.287,
+  "p95_ms": 3.021
+ },
+ "Transformer (relative position, velocity)": {
+  "parameters": 471555,
+  "median_ms": 1.803,
+  "p95_ms": 2.479
+ },
+ "TSMixer": {
+  "parameters": 51171,
+  "median_ms": 0.129,
+  "p95_ms": 0.181
+ },
+ "TSMixer (d=256)": {
+  "parameters": 100323,
+  "median_ms": 0.141,
+  "p95_ms": 0.207
+ },
+ "LightTDI": {
+  "parameters": 18817,
+  "median_ms": 0.484,
+  "p95_ms": 0.634
+ },
+ "FlightBERT++": {
+  "parameters": 48804289,
+  "median_ms": 71.527,
+  "p95_ms": 74.964
+ },
+ "WTFTP+ (published)": {
+  "parameters": 1202437,
+  "median_ms": 4.078,
+  "p95_ms": 5.081
+ },
+ "WTFTP+ (selected)": {
+  "parameters": 1202437,
+  "median_ms": 4.078,
+  "p95_ms": 5.081
+ }
+}

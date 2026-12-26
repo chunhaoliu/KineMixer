@@ -1,0 +1,3490 @@
+{
+ "checkpoints": [
+  {
+   "file": "kinemixer_tartanaviation_H10_s42.pt",
+   "name": "KineMixer",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72633,
+   "sha256": "7c8706395170cb78b9d1704c146bbcbef13d10310654166eb562e17c94d2f2ad"
+  },
+  {
+   "file": "kinemixer_tartanaviation_H10_s123.pt",
+   "name": "KineMixer",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72633,
+   "sha256": "0f9d1d4ecc9cbd22eeaa94babc9b3e34258e958123a1311442a4a34ae7c2f868"
+  },
+  {
+   "file": "kinemixer_tartanaviation_H10_s456.pt",
+   "name": "KineMixer",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72633,
+   "sha256": "fd2acc93168a97edc6b14c440e6e80dae97dd2f257f985423c2310f21982d8c3"
+  },
+  {
+   "file": "kinemixer_tartanaviation_H20_s42.pt",
+   "name": "KineMixer",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73243,
+   "sha256": "fbbe34a0673e436be087f0ae86e0c1af5efd0ebce91778871b8d124abea700b8"
+  },
+  {
+   "file": "kinemixer_tartanaviation_H20_s123.pt",
+   "name": "KineMixer",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73243,
+   "sha256": "ddb5609213d7369f5d3406ad3e3ce54028a3e2a9bb24d588e357525bd7c14407"
+  },
+  {
+   "file": "kinemixer_tartanaviation_H20_s456.pt",
+   "name": "KineMixer",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73243,
+   "sha256": "4ee04074e7fa6d21c1e27ca3e39ed2023080069f2b52c11ce75e7a4356cc6909"
+  },
+  {
+   "file": "kinemixer_tartanaviation_H30_s42.pt",
+   "name": "KineMixer",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73853,
+   "sha256": "e04cb1c41ef151e03c7ef13f369058251bf5358165d21bf266dbb5b400f94a2b"
+  },
+  {
+   "file": "kinemixer_tartanaviation_H30_s123.pt",
+   "name": "KineMixer",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73853,
+   "sha256": "45a2c6cfbc55f3929d4e619c00a157a854d690e992c775517d2d6f56a888c43a"
+  },
+  {
+   "file": "kinemixer_tartanaviation_H30_s456.pt",
+   "name": "KineMixer",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73853,
+   "sha256": "5cc870f63ae1fe9100b8fff0a48004a3d2ad7058cfcd3045322d2be178263acf"
+  },
+  {
+   "file": "kinemixer_tartanaviation_H60_s42.pt",
+   "name": "KineMixer",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75683,
+   "sha256": "bf83fc8202ac3568ee40f8eeaa73f8fe786e4fc40d6fa29305e643be7a8b715c"
+  },
+  {
+   "file": "kinemixer_tartanaviation_H60_s123.pt",
+   "name": "KineMixer",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75683,
+   "sha256": "6d9ff249f2b2225928525bdc102fe9acdb71ff8422c2207a120ec0b35b35a239"
+  },
+  {
+   "file": "kinemixer_tartanaviation_H60_s456.pt",
+   "name": "KineMixer",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75683,
+   "sha256": "821068f1a05f219792f0e8760b891e025b7cafed87135a635522d392a0465bea"
+  },
+  {
+   "file": "kinemixer_trajair_H10_s42.pt",
+   "name": "KineMixer",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72633,
+   "sha256": "caa05afea3bb155e6f07786c85306a5355f23a8b3801f2e2781278b3a9a4e4a2"
+  },
+  {
+   "file": "kinemixer_trajair_H10_s123.pt",
+   "name": "KineMixer",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72633,
+   "sha256": "edc286ac0a69f5463da4b5f4770296973887e46015cc8230620988c7e42026db"
+  },
+  {
+   "file": "kinemixer_trajair_H10_s456.pt",
+   "name": "KineMixer",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72633,
+   "sha256": "076f1c0d13cb9fe855b67eaa0b11ffc2e59fecf4ad496b9af39f7bebca106f1c"
+  },
+  {
+   "file": "kinemixer_trajair_H20_s42.pt",
+   "name": "KineMixer",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73243,
+   "sha256": "832829541c803499ca604ce1ead112800b6de49775cd64b1ade47a9b0ba530a3"
+  },
+  {
+   "file": "kinemixer_trajair_H20_s123.pt",
+   "name": "KineMixer",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73243,
+   "sha256": "2b9d93fa4da4d467a88ad95dc34a2d4d680d66e3b71f296567381f96b3fb873f"
+  },
+  {
+   "file": "kinemixer_trajair_H20_s456.pt",
+   "name": "KineMixer",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73243,
+   "sha256": "f161654b90ae862613d53ced701030fc4d9fe348aa9526e788503f1d0dea1042"
+  },
+  {
+   "file": "kinemixer_trajair_H30_s42.pt",
+   "name": "KineMixer",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73853,
+   "sha256": "90c162e8dacc549f10e9b4ae1939b59782186c5ee78bd2d7e16f8e8a57cb2608"
+  },
+  {
+   "file": "kinemixer_trajair_H30_s123.pt",
+   "name": "KineMixer",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73853,
+   "sha256": "cde2fae329223340b0269386faa0136d577721a6ea3fb5c5ea4e7ccdd88c75f5"
+  },
+  {
+   "file": "kinemixer_trajair_H30_s456.pt",
+   "name": "KineMixer",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73853,
+   "sha256": "2e9af72268a1f58815170f44e62c7908e0a303f7251d7d0cac393b0f0855471d"
+  },
+  {
+   "file": "kinemixer_trajair_H60_s42.pt",
+   "name": "KineMixer",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75683,
+   "sha256": "60fa365b6928a496deb4197b0459bc76e04ecf463627d48d06b03b0ba434dc82"
+  },
+  {
+   "file": "kinemixer_trajair_H60_s123.pt",
+   "name": "KineMixer",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75683,
+   "sha256": "490c44eb9eec630b0a1618b646ca550a86613c5bfaa6a273e353606d34828d29"
+  },
+  {
+   "file": "kinemixer_trajair_H60_s456.pt",
+   "name": "KineMixer",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75683,
+   "sha256": "2d93c972b3fb67b3f74f80d37755834583ae31afee55731e5317c85309a0d311"
+  },
+  {
+   "file": "kinemixer-position_tartanaviation_H10_s42.pt",
+   "name": "KineMixer (position)",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72537,
+   "sha256": "392c2b6ac3dc148a88abf34f63301cb6059b69446f708f25e5dd05d4bbdd3fbc"
+  },
+  {
+   "file": "kinemixer-position_tartanaviation_H10_s123.pt",
+   "name": "KineMixer (position)",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72537,
+   "sha256": "4d3207701a5efff766ca9c1432ca40fecd1181e9b87a6ea3ed78f4209c259c79"
+  },
+  {
+   "file": "kinemixer-position_tartanaviation_H10_s456.pt",
+   "name": "KineMixer (position)",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72537,
+   "sha256": "fae3bbd94a91c042a7f1b579cbaa6ecb0bbfd443aefc0112cff5dc938d203d3b"
+  },
+  {
+   "file": "kinemixer-position_tartanaviation_H20_s42.pt",
+   "name": "KineMixer (position)",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73147,
+   "sha256": "131b0f1be8644fb8acc47afe2888bee25d8673b132042dcb62dd4728b5af97dd"
+  },
+  {
+   "file": "kinemixer-position_tartanaviation_H20_s123.pt",
+   "name": "KineMixer (position)",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73147,
+   "sha256": "0b25c7b343dfe14bb7b10dd23fb4fc2391bc6dff7f9dac6b0591d8d669be0472"
+  },
+  {
+   "file": "kinemixer-position_tartanaviation_H20_s456.pt",
+   "name": "KineMixer (position)",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73147,
+   "sha256": "7fced2d514c8b0a9dbe25fb032ac0540031dea6f074a38f6cacc3a5e48e2d84d"
+  },
+  {
+   "file": "kinemixer-position_tartanaviation_H30_s42.pt",
+   "name": "KineMixer (position)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73757,
+   "sha256": "55df10f254414a9728dfc8adc097f02d0dc1da05ff730a5b9ef9a83e542d0641"
+  },
+  {
+   "file": "kinemixer-position_tartanaviation_H30_s123.pt",
+   "name": "KineMixer (position)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73757,
+   "sha256": "7c96ab854a77d3105ef9349d66aac6555176ae7dc2e940f6e3230e762f86d884"
+  },
+  {
+   "file": "kinemixer-position_tartanaviation_H30_s456.pt",
+   "name": "KineMixer (position)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73757,
+   "sha256": "0a36e1b217087cbb0fee92cabaa6e3089c930dcbaa05e1f36b97a8be028e94b4"
+  },
+  {
+   "file": "kinemixer-position_tartanaviation_H60_s42.pt",
+   "name": "KineMixer (position)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75587,
+   "sha256": "9c76aa4b9c03bbff150cc1296292e49d8aecd8d11ba4710459916d42f776442d"
+  },
+  {
+   "file": "kinemixer-position_tartanaviation_H60_s123.pt",
+   "name": "KineMixer (position)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75587,
+   "sha256": "22fbea93b425889d75583688081ef556591786c7d8afb133601d2ff268ecb653"
+  },
+  {
+   "file": "kinemixer-position_tartanaviation_H60_s456.pt",
+   "name": "KineMixer (position)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75587,
+   "sha256": "a6337a11f50468375adf9ddf5148484aed975fc1c7d6ba6a689adcef78c14ac4"
+  },
+  {
+   "file": "kinemixer-position_trajair_H10_s42.pt",
+   "name": "KineMixer (position)",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72537,
+   "sha256": "ddef5d6d1d7c56eeafb0509de08b020265a5f21e97574ee10ca34cea5b661417"
+  },
+  {
+   "file": "kinemixer-position_trajair_H10_s123.pt",
+   "name": "KineMixer (position)",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72537,
+   "sha256": "9698fe21c497dd447ef325cb456e710c8bad3dbfab153a0580d19974b3d6d039"
+  },
+  {
+   "file": "kinemixer-position_trajair_H10_s456.pt",
+   "name": "KineMixer (position)",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72537,
+   "sha256": "e24b90d3e3a07dedc2d87a7abaac4ab1a7fd46da001cf221c8711e3be5069392"
+  },
+  {
+   "file": "kinemixer-position_trajair_H20_s42.pt",
+   "name": "KineMixer (position)",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73147,
+   "sha256": "4ffa8f0c41c9133bb2949fd8a11850318fbd82cf5c4065ea88b36c2586ff6413"
+  },
+  {
+   "file": "kinemixer-position_trajair_H20_s123.pt",
+   "name": "KineMixer (position)",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73147,
+   "sha256": "e3431489885ab5ca3e5b5b3cb44a5cdf1c9502f0a10ac8b16584561f330cea8e"
+  },
+  {
+   "file": "kinemixer-position_trajair_H20_s456.pt",
+   "name": "KineMixer (position)",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73147,
+   "sha256": "bd71de9dde1217932f73ec54868a9cf5582dd5cec8e93478ce4763dea31244dd"
+  },
+  {
+   "file": "kinemixer-position_trajair_H30_s42.pt",
+   "name": "KineMixer (position)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73757,
+   "sha256": "d06ac0a9db765c4168953b5a7659ecc9fbc802d999b3abe2f5491b482026fa2f"
+  },
+  {
+   "file": "kinemixer-position_trajair_H30_s123.pt",
+   "name": "KineMixer (position)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73757,
+   "sha256": "5630cf2f296c6cded7d0645c9578cc0e5fa6a91113f87033a246a0c5d32888ae"
+  },
+  {
+   "file": "kinemixer-position_trajair_H30_s456.pt",
+   "name": "KineMixer (position)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73757,
+   "sha256": "b7af5cfbab4238bc5d0d1818f04ca3ea8ba5e8ef2bf41816b3fa10a03ac2187e"
+  },
+  {
+   "file": "kinemixer-position_trajair_H60_s42.pt",
+   "name": "KineMixer (position)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75587,
+   "sha256": "708b6a460eaa3cb21cc6f8023334c99a6304cf2d0633f315fa7adca7661f4942"
+  },
+  {
+   "file": "kinemixer-position_trajair_H60_s123.pt",
+   "name": "KineMixer (position)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75587,
+   "sha256": "85e19fcea6cbf4fccca621970c7b3fe4ef2d6b834752261b4023509e5343dc65"
+  },
+  {
+   "file": "kinemixer-position_trajair_H60_s456.pt",
+   "name": "KineMixer (position)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75587,
+   "sha256": "270e7bfabaad83237335600d22d08c3ce52f4b3a3d9d39c0cf261ca21aac4a65"
+  },
+  {
+   "file": "kinemixer-position-c-16_tartanaviation_H30_s42.pt",
+   "name": "KineMixer (position, C=16)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 16
+   },
+   "noise_trained": false,
+   "parameters": 61309,
+   "sha256": "52c9dd36f5f1fb5d2e380853086ee4300528317f14897226771b1929efe85368"
+  },
+  {
+   "file": "kinemixer-position-c-16_tartanaviation_H30_s123.pt",
+   "name": "KineMixer (position, C=16)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 16
+   },
+   "noise_trained": false,
+   "parameters": 61309,
+   "sha256": "66263582db44b989b78e7128ae5a809b77d89805ac7aabf3601b9a6002fac613"
+  },
+  {
+   "file": "kinemixer-position-c-16_tartanaviation_H30_s456.pt",
+   "name": "KineMixer (position, C=16)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 16
+   },
+   "noise_trained": false,
+   "parameters": 61309,
+   "sha256": "017d7244d1ff58f5d30eec92279439f8be68545efaead82117e30e6536a2da60"
+  },
+  {
+   "file": "kinemixer-position-c-16_tartanaviation_H60_s42.pt",
+   "name": "KineMixer (position, C=16)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 16
+   },
+   "noise_trained": false,
+   "parameters": 63139,
+   "sha256": "6778fc9f2a56d806a9290fa4d3767bea3c2899e7e14bc0d02bf8182570f9d0de"
+  },
+  {
+   "file": "kinemixer-position-c-16_tartanaviation_H60_s123.pt",
+   "name": "KineMixer (position, C=16)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 16
+   },
+   "noise_trained": false,
+   "parameters": 63139,
+   "sha256": "9e2920bdf820c1a178cad9f847f1885f84b12fa9593fca53249393558bee737c"
+  },
+  {
+   "file": "kinemixer-position-c-16_tartanaviation_H60_s456.pt",
+   "name": "KineMixer (position, C=16)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 16
+   },
+   "noise_trained": false,
+   "parameters": 63139,
+   "sha256": "a65b0b9f291100c431c12d0dcd960709e2350b537470a8def3d5e33e02bc4731"
+  },
+  {
+   "file": "kinemixer-position-c-16_trajair_H30_s42.pt",
+   "name": "KineMixer (position, C=16)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 16
+   },
+   "noise_trained": false,
+   "parameters": 61309,
+   "sha256": "874aec5987737d321621d553ddb06f8a13fd84dfb71c02a5a1c65120d06cad03"
+  },
+  {
+   "file": "kinemixer-position-c-16_trajair_H30_s123.pt",
+   "name": "KineMixer (position, C=16)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 16
+   },
+   "noise_trained": false,
+   "parameters": 61309,
+   "sha256": "68fe165b0d011fad4a52dd74cb351d7a6f6ed38e60b39f5d0a96a026b4a719c3"
+  },
+  {
+   "file": "kinemixer-position-c-16_trajair_H30_s456.pt",
+   "name": "KineMixer (position, C=16)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 16
+   },
+   "noise_trained": false,
+   "parameters": 61309,
+   "sha256": "159654c047646e20a47f0af969eb20e7130a82e03e84100a3fc25c2d8d8d2377"
+  },
+  {
+   "file": "kinemixer-position-c-16_trajair_H60_s42.pt",
+   "name": "KineMixer (position, C=16)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 16
+   },
+   "noise_trained": false,
+   "parameters": 63139,
+   "sha256": "3fa7f53dd848a0ebaea0c88c9ebcf413992b2dbb6cbce84aeab50947890d0997"
+  },
+  {
+   "file": "kinemixer-position-c-16_trajair_H60_s123.pt",
+   "name": "KineMixer (position, C=16)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 16
+   },
+   "noise_trained": false,
+   "parameters": 63139,
+   "sha256": "3b523848d967e2e495abcc12113d63171b821c4d2de3ddef8005a6e110f72ec9"
+  },
+  {
+   "file": "kinemixer-position-c-16_trajair_H60_s456.pt",
+   "name": "KineMixer (position, C=16)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 16
+   },
+   "noise_trained": false,
+   "parameters": 63139,
+   "sha256": "401fd6a1bbe904887681a74a3797f5d37880406b34c330e5ac5166030a96629d"
+  },
+  {
+   "file": "kinemixer-position-c-64_tartanaviation_H30_s42.pt",
+   "name": "KineMixer (position, C=64)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 64
+   },
+   "noise_trained": false,
+   "parameters": 98653,
+   "sha256": "281da0e678091d0271bfdc56e10ea830940b52269910092f528b7a56fccb8144"
+  },
+  {
+   "file": "kinemixer-position-c-64_tartanaviation_H30_s123.pt",
+   "name": "KineMixer (position, C=64)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 64
+   },
+   "noise_trained": false,
+   "parameters": 98653,
+   "sha256": "229ab7a4a826c14500e22e6af4e06ffa5382c460b6c4522a5b1b723eed70108b"
+  },
+  {
+   "file": "kinemixer-position-c-64_tartanaviation_H30_s456.pt",
+   "name": "KineMixer (position, C=64)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 64
+   },
+   "noise_trained": false,
+   "parameters": 98653,
+   "sha256": "5cb0cfb0689ac6b3193e50c285340f206491f7d73a88c1a79e43ff6c48d4ca35"
+  },
+  {
+   "file": "kinemixer-position-c-64_tartanaviation_H60_s42.pt",
+   "name": "KineMixer (position, C=64)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 64
+   },
+   "noise_trained": false,
+   "parameters": 100483,
+   "sha256": "ab2d55fd9f3664dfbaa5c1d431822537d176309ef5dc458b9ba0f5fd39d2f460"
+  },
+  {
+   "file": "kinemixer-position-c-64_tartanaviation_H60_s123.pt",
+   "name": "KineMixer (position, C=64)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 64
+   },
+   "noise_trained": false,
+   "parameters": 100483,
+   "sha256": "837edb9e7d0651086547a7b194822da23029040c6129764b40037397a31e4cb0"
+  },
+  {
+   "file": "kinemixer-position-c-64_tartanaviation_H60_s456.pt",
+   "name": "KineMixer (position, C=64)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 64
+   },
+   "noise_trained": false,
+   "parameters": 100483,
+   "sha256": "405cdde1b139a9acdbdf74321ee6892153b6674b32d679564198dba3b452deb5"
+  },
+  {
+   "file": "kinemixer-position-c-64_trajair_H30_s42.pt",
+   "name": "KineMixer (position, C=64)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 64
+   },
+   "noise_trained": false,
+   "parameters": 98653,
+   "sha256": "7101e7b7ff884a98e0e1c47358d3bd1b45d14b26819da81f755bbc3fd42870a4"
+  },
+  {
+   "file": "kinemixer-position-c-64_trajair_H30_s123.pt",
+   "name": "KineMixer (position, C=64)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 64
+   },
+   "noise_trained": false,
+   "parameters": 98653,
+   "sha256": "a40b2573c37d520c2ad1dc0a3e2a031e73add9a62838fc73d61213b2e4cede9f"
+  },
+  {
+   "file": "kinemixer-position-c-64_trajair_H30_s456.pt",
+   "name": "KineMixer (position, C=64)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 64
+   },
+   "noise_trained": false,
+   "parameters": 98653,
+   "sha256": "d96d76263594fe8a8177fd4eb82eeecd42e918f10de80cd636417a9b9d41e5c1"
+  },
+  {
+   "file": "kinemixer-position-c-64_trajair_H60_s42.pt",
+   "name": "KineMixer (position, C=64)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 64
+   },
+   "noise_trained": false,
+   "parameters": 100483,
+   "sha256": "89199191679d442c90d047e2954abf5f4f54dc83598ef7bc8adc16c04d529d59"
+  },
+  {
+   "file": "kinemixer-position-c-64_trajair_H60_s123.pt",
+   "name": "KineMixer (position, C=64)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 64
+   },
+   "noise_trained": false,
+   "parameters": 100483,
+   "sha256": "3767d1317664ee1813b3fb4309ec9210f8c5263151db3eba6f14c98e9c28de66"
+  },
+  {
+   "file": "kinemixer-position-c-64_trajair_H60_s456.pt",
+   "name": "KineMixer (position, C=64)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 64
+   },
+   "noise_trained": false,
+   "parameters": 100483,
+   "sha256": "6d7925153c0426908c19bbf6bf31b1337a0507edcd1d3cc218313930df2144e0"
+  },
+  {
+   "file": "kinemixer-position-c-8_tartanaviation_H30_s42.pt",
+   "name": "KineMixer (position, C=8)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 8
+   },
+   "noise_trained": false,
+   "parameters": 55085,
+   "sha256": "d93ca2eb98808d5b11f8d99a67b975a239db499091ae8a69e17a078f36ddc506"
+  },
+  {
+   "file": "kinemixer-position-c-8_tartanaviation_H30_s123.pt",
+   "name": "KineMixer (position, C=8)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 8
+   },
+   "noise_trained": false,
+   "parameters": 55085,
+   "sha256": "9fa49cf0b93a9795164e3812e0cd7627f6f67b807eb5e18b8c2aaccc053a6fb1"
+  },
+  {
+   "file": "kinemixer-position-c-8_tartanaviation_H30_s456.pt",
+   "name": "KineMixer (position, C=8)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 8
+   },
+   "noise_trained": false,
+   "parameters": 55085,
+   "sha256": "565c4205340325623174e2d921af72370a5ad67d618adcd4549b84f131040c98"
+  },
+  {
+   "file": "kinemixer-position-c-8_tartanaviation_H60_s42.pt",
+   "name": "KineMixer (position, C=8)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 8
+   },
+   "noise_trained": false,
+   "parameters": 56915,
+   "sha256": "4f37ebf7f22d836334be93d69d49f86a51a56003e2a36b7c209e1d69bf2e395d"
+  },
+  {
+   "file": "kinemixer-position-c-8_tartanaviation_H60_s123.pt",
+   "name": "KineMixer (position, C=8)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 8
+   },
+   "noise_trained": false,
+   "parameters": 56915,
+   "sha256": "f391f0999b480ef030903e6b294774ecb4a5a4ca997baf1341b59126a4ab9932"
+  },
+  {
+   "file": "kinemixer-position-c-8_tartanaviation_H60_s456.pt",
+   "name": "KineMixer (position, C=8)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 8
+   },
+   "noise_trained": false,
+   "parameters": 56915,
+   "sha256": "2dd949d9d51a643c129622a8a9342f975c85acda1927d15fe1a2f2b4b6a303be"
+  },
+  {
+   "file": "kinemixer-position-c-8_trajair_H30_s42.pt",
+   "name": "KineMixer (position, C=8)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 8
+   },
+   "noise_trained": false,
+   "parameters": 55085,
+   "sha256": "d2d9ee8f127c5e1d5bc8e92449079ba7df48b0f142398dd4894e5d52c04c2ed6"
+  },
+  {
+   "file": "kinemixer-position-c-8_trajair_H30_s123.pt",
+   "name": "KineMixer (position, C=8)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 8
+   },
+   "noise_trained": false,
+   "parameters": 55085,
+   "sha256": "19ea0e3539cf40886533fed9e35438c3f21e3a64ca9da81c5c5255c6f41826d9"
+  },
+  {
+   "file": "kinemixer-position-c-8_trajair_H30_s456.pt",
+   "name": "KineMixer (position, C=8)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 8
+   },
+   "noise_trained": false,
+   "parameters": 55085,
+   "sha256": "1bb0868957f71c65481b997a53243ffd366831583b656bf6bf056f81657d6b54"
+  },
+  {
+   "file": "kinemixer-position-c-8_trajair_H60_s42.pt",
+   "name": "KineMixer (position, C=8)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 8
+   },
+   "noise_trained": false,
+   "parameters": 56915,
+   "sha256": "ef099a76a8be6ede68d96499877637c335af3aa4508b3b44075111c406fc3e5e"
+  },
+  {
+   "file": "kinemixer-position-c-8_trajair_H60_s123.pt",
+   "name": "KineMixer (position, C=8)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 8
+   },
+   "noise_trained": false,
+   "parameters": 56915,
+   "sha256": "21f62a3ed34a36ed1ffcca75d41773e57afef32ed880394a2509f4938f812481"
+  },
+  {
+   "file": "kinemixer-position-c-8_trajair_H60_s456.pt",
+   "name": "KineMixer (position, C=8)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 8
+   },
+   "noise_trained": false,
+   "parameters": 56915,
+   "sha256": "dd359e4a35cbd57428cf541b805af706f2574d19f79b210e397f9112f184062a"
+  },
+  {
+   "file": "kinemixer-relpos-vel_tartanaviation_H10_s42.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 54873,
+   "sha256": "538aa1761eec686e0984321e5f848bfe870ab5e2072bfe9549a90dbe6cfe2f5d"
+  },
+  {
+   "file": "kinemixer-relpos-vel_tartanaviation_H10_s123.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 54873,
+   "sha256": "a8149115b37e380cdb22900df43bed7ca649b7593a00d7fcb99622a72a517359"
+  },
+  {
+   "file": "kinemixer-relpos-vel_tartanaviation_H10_s456.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 54873,
+   "sha256": "3e9522e97b3a02cc2dea034dd944cb4fade7b97c3bdede500b3d1c95baae6f60"
+  },
+  {
+   "file": "kinemixer-relpos-vel_tartanaviation_H20_s42.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55483,
+   "sha256": "a7ff27240413b702d89421bd0c5cbdceb4e4b36650af50dedb61dff46a8d1c65"
+  },
+  {
+   "file": "kinemixer-relpos-vel_tartanaviation_H20_s123.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55483,
+   "sha256": "f1eedca11cf3e1fcb5773f4632d5d6020974100ebf5f2cebcf57c425efa7e53c"
+  },
+  {
+   "file": "kinemixer-relpos-vel_tartanaviation_H20_s456.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55483,
+   "sha256": "8848cc1ed58fa5a5af27ade261dda87e091e86a4016334ba092de28a108c3eef"
+  },
+  {
+   "file": "kinemixer-relpos-vel_tartanaviation_H30_s42.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 56093,
+   "sha256": "e2691994b79bd33a462e40eb2342f87c56bfb07d2b538b6e661b453bf03e52a1"
+  },
+  {
+   "file": "kinemixer-relpos-vel_tartanaviation_H30_s123.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 56093,
+   "sha256": "eacfb94dca12bdbba1c6716400ddd418f6dc1be4b8a049ae7465a0ff73d06309"
+  },
+  {
+   "file": "kinemixer-relpos-vel_tartanaviation_H30_s456.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 56093,
+   "sha256": "dbea6655f455c3d671fbed6fdd964f8763dda3bc7c88bf11556541b623651fa0"
+  },
+  {
+   "file": "kinemixer-relpos-vel_tartanaviation_H60_s42.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75779,
+   "sha256": "e5445d7dc96d553fa673c9e297dd1c242f4098a80666b84e685f2f7ca1219e90"
+  },
+  {
+   "file": "kinemixer-relpos-vel_tartanaviation_H60_s123.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75779,
+   "sha256": "144be1349e9585515cc07a86b62c91b12303ae09f8b14540aa79cda2c930e132"
+  },
+  {
+   "file": "kinemixer-relpos-vel_tartanaviation_H60_s456.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75779,
+   "sha256": "92f17ee31b559a42932cc89d2ab7f9121f1ca14d16e2fc2e0a1ad69b8d06c775"
+  },
+  {
+   "file": "kinemixer-relpos-vel_trajair_H10_s42.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72729,
+   "sha256": "93180f7682ef4e57f9102c8f97acdb5739c617acbf4313fd972d4adbb82dd668"
+  },
+  {
+   "file": "kinemixer-relpos-vel_trajair_H10_s123.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72729,
+   "sha256": "d7fa131eb25fb3cd6e5598b495c9f95e48e171899953df0678280c432747592d"
+  },
+  {
+   "file": "kinemixer-relpos-vel_trajair_H10_s456.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72729,
+   "sha256": "dfc70eb2736c90feca3169a6fb94fc57845c889a831cf464db93f4a32edda333"
+  },
+  {
+   "file": "kinemixer-relpos-vel_trajair_H20_s42.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73339,
+   "sha256": "781a3abee36fd80cae24b8605c0ab15caa199d96a3351cb431b63cfeeb809157"
+  },
+  {
+   "file": "kinemixer-relpos-vel_trajair_H20_s123.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73339,
+   "sha256": "908dc5d491da31db0050fd54db0cd35f38d9c94cf5824b14a324b694bd04ed9a"
+  },
+  {
+   "file": "kinemixer-relpos-vel_trajair_H20_s456.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73339,
+   "sha256": "817bc8314ec684e251c837be7c5d697717ccdf60c4bd92d515efbf6d962a8d6c"
+  },
+  {
+   "file": "kinemixer-relpos-vel_trajair_H30_s42.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73949,
+   "sha256": "1c76e70286c640f771e35c7f53bd001a735e0dd09030a1749a8f979bbd8e9120"
+  },
+  {
+   "file": "kinemixer-relpos-vel_trajair_H30_s123.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73949,
+   "sha256": "08695efb6209d7cf4220e8137e65ee3d309874839bed6b43735aa23318f1d4b7"
+  },
+  {
+   "file": "kinemixer-relpos-vel_trajair_H30_s456.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73949,
+   "sha256": "7714167b9e8903800ef2cece943214cfa8021608ba2f42856660c772cca351b2"
+  },
+  {
+   "file": "kinemixer-relpos-vel_trajair_H60_s42.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75779,
+   "sha256": "ee61c68726396579ee7044f891dfcb033302441145df8113d127dc10722fdc51"
+  },
+  {
+   "file": "kinemixer-relpos-vel_trajair_H60_s123.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75779,
+   "sha256": "d1ad63dc6b8ba6fc955993f2d989afadf41e0b7d8ad64b4b4404aefc54163226"
+  },
+  {
+   "file": "kinemixer-relpos-vel_trajair_H60_s456.pt",
+   "name": "KineMixer (relative position, velocity)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75779,
+   "sha256": "ce98f7cca2d155a8258aeb40beed92f917274077150a63cb4d98c1287eb59c00"
+  },
+  {
+   "file": "kinemixer-relpos-vel-noise_tartanaviation_H30_s42.pt",
+   "name": "KineMixer (relative position, velocity) [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 56093,
+   "sha256": "1eb794415f239e17601810972d7f290cbc628aa939283426b2c983fc40cb368c"
+  },
+  {
+   "file": "kinemixer-relpos-vel-noise_tartanaviation_H30_s123.pt",
+   "name": "KineMixer (relative position, velocity) [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 56093,
+   "sha256": "98ac7d218aad27af0201e1895fe5d2f91313055be4d78645f6e9d531d7434bee"
+  },
+  {
+   "file": "kinemixer-relpos-vel-noise_tartanaviation_H30_s456.pt",
+   "name": "KineMixer (relative position, velocity) [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 56093,
+   "sha256": "5e2489ec60f277ce22d409c6499c87bb8f89009b3fa6ac40d9273ab1dceb3bf1"
+  },
+  {
+   "file": "kinemixer-relpos-vel-noise_tartanaviation_H60_s42.pt",
+   "name": "KineMixer (relative position, velocity) [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 75779,
+   "sha256": "f84a681fb0ce2b8e4977653050affa41fc2e3bea0dd4897bc66656c6241092cc"
+  },
+  {
+   "file": "kinemixer-relpos-vel-noise_tartanaviation_H60_s123.pt",
+   "name": "KineMixer (relative position, velocity) [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 75779,
+   "sha256": "eb685ef2135ad84e147cee6700cd596076d11a8ccc2e0f07a0bceb3740962cf9"
+  },
+  {
+   "file": "kinemixer-relpos-vel-noise_tartanaviation_H60_s456.pt",
+   "name": "KineMixer (relative position, velocity) [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 75779,
+   "sha256": "713179d48deb5136f8e0dc4a2e26910c821267fc3a6f4b7e8f316b2a13a7c445"
+  },
+  {
+   "file": "kinemixer-relpos-vel-noise_trajair_H30_s42.pt",
+   "name": "KineMixer (relative position, velocity) [noise]",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 73949,
+   "sha256": "3775f341ea7f39719d0600299487b34372e6ebef6f1360bd26e426133e3f4a57"
+  },
+  {
+   "file": "kinemixer-relpos-vel-noise_trajair_H30_s123.pt",
+   "name": "KineMixer (relative position, velocity) [noise]",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 73949,
+   "sha256": "d7f49c330ee65869789b005be57f33a259b95c57edd21aa8efadf675c88f7981"
+  },
+  {
+   "file": "kinemixer-relpos-vel-noise_trajair_H30_s456.pt",
+   "name": "KineMixer (relative position, velocity) [noise]",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 73949,
+   "sha256": "0ccf1676607192f55cbf59d8d053a63122c727451e041acfebe9813b88a2601e"
+  },
+  {
+   "file": "kinemixer-relpos-vel-noise_trajair_H60_s42.pt",
+   "name": "KineMixer (relative position, velocity) [noise]",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 75779,
+   "sha256": "9d8453b70a9053be01a7820eb6c7daddc0c9f38142df05a535a9f22293782216"
+  },
+  {
+   "file": "kinemixer-relpos-vel-noise_trajair_H60_s123.pt",
+   "name": "KineMixer (relative position, velocity) [noise]",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 75779,
+   "sha256": "adb0b15685dedaeedc4a2c28a5723fe16aa9d2ab38489f256b85c9adaae1a495"
+  },
+  {
+   "file": "kinemixer-relpos-vel-noise_trajair_H60_s456.pt",
+   "name": "KineMixer (relative position, velocity) [noise]",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative+velocity",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 75779,
+   "sha256": "60b3bc8811b859738bb323f2887ad083844553f8c3d13f5a3eabfc21292ad0f0"
+  },
+  {
+   "file": "kinemixer-velocity_tartanaviation_H10_s42.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 54777,
+   "sha256": "8e4d08844166012b958f5c1231097683db532b5ccb474a25109e92163a6b2e54"
+  },
+  {
+   "file": "kinemixer-velocity_tartanaviation_H10_s123.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 54777,
+   "sha256": "2c70ce5de307846c44404ab1cb88013bef722e9ef0ddc2ed8bb3f7b4ce1346e0"
+  },
+  {
+   "file": "kinemixer-velocity_tartanaviation_H10_s456.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 54777,
+   "sha256": "8db94185afed8ec4321b6f96afb78bb42eb81f3073fedcb28d034cd4ce040b6a"
+  },
+  {
+   "file": "kinemixer-velocity_tartanaviation_H20_s42.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55387,
+   "sha256": "3ed4b5e35769bf56a63a58ca5b9c3eb9acde006d0d6715dd1c14e480e442ec97"
+  },
+  {
+   "file": "kinemixer-velocity_tartanaviation_H20_s123.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55387,
+   "sha256": "cf5b7a3b78cb85ded00ef80bdd45abb4fb3fb627629b758207660f42a45a77df"
+  },
+  {
+   "file": "kinemixer-velocity_tartanaviation_H20_s456.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55387,
+   "sha256": "121b2361ea2c13b933a1f6b5acb3650a1abe8a9916d49ef83333c5f3e236da4f"
+  },
+  {
+   "file": "kinemixer-velocity_tartanaviation_H30_s42.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55997,
+   "sha256": "ca9aa6345eaceff7a199b6bb6ff4c036e4997956a5e9c5fb5b07d015eafa7665"
+  },
+  {
+   "file": "kinemixer-velocity_tartanaviation_H30_s123.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55997,
+   "sha256": "2aa4b982e1f8f636ca80129bd89bcb51aab3e3590271c68134e326a195e80fa8"
+  },
+  {
+   "file": "kinemixer-velocity_tartanaviation_H30_s456.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55997,
+   "sha256": "6862a3f0e239ca72429e93e69f881a2fa7c8814b3a42eb2224b99dae5a970633"
+  },
+  {
+   "file": "kinemixer-velocity_tartanaviation_H60_s42.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 57827,
+   "sha256": "9db04f9181433bebc4bb684c650738788ba16282b0f3415f68d08ffb749b21d3"
+  },
+  {
+   "file": "kinemixer-velocity_tartanaviation_H60_s123.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 57827,
+   "sha256": "4c545a0996107fd2e640651a410bf77f05f90ddd23dfea6441f6d032df3c340a"
+  },
+  {
+   "file": "kinemixer-velocity_tartanaviation_H60_s456.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 57827,
+   "sha256": "e839056dc24715ca09a3c72d873f8661134c7f2e8a85613c3e60260cf371cac7"
+  },
+  {
+   "file": "kinemixer-velocity_trajair_H10_s42.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 54777,
+   "sha256": "48008b73b1ee017a412a3e4fd8a985c6011f2e5d38cb833da3cad69b06f45c55"
+  },
+  {
+   "file": "kinemixer-velocity_trajair_H10_s123.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 54777,
+   "sha256": "20fb67206afa0a203e605f6ef11454f01035f66c13281a9f737f7dd1629aa530"
+  },
+  {
+   "file": "kinemixer-velocity_trajair_H10_s456.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 54777,
+   "sha256": "abf87912631ee2bf2b0e8d446677c601c747b3de2623919c034437e138aff417"
+  },
+  {
+   "file": "kinemixer-velocity_trajair_H20_s42.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55387,
+   "sha256": "c4e623ab92a5c9f8671c375c5521edd80ba25093ffe4c68ba8cbef8ed15e59fc"
+  },
+  {
+   "file": "kinemixer-velocity_trajair_H20_s123.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55387,
+   "sha256": "83466650ff79f43288b61750a8d0ef48482415bee2e93bbb76f8a522e0021ad3"
+  },
+  {
+   "file": "kinemixer-velocity_trajair_H20_s456.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55387,
+   "sha256": "ca8f5c1e3e2ea88f46f4525e5cd5729043e58da65c076f4309759012630e2521"
+  },
+  {
+   "file": "kinemixer-velocity_trajair_H30_s42.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55997,
+   "sha256": "42757a5b34ee065887cb0cd7ca78314a734be25df20e60fc484a91b6d34285a4"
+  },
+  {
+   "file": "kinemixer-velocity_trajair_H30_s123.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55997,
+   "sha256": "a7deb0cdbcdf4be0579fa47af18050dc9ad4ee5268bb03d27677e10b7e27da81"
+  },
+  {
+   "file": "kinemixer-velocity_trajair_H30_s456.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 96,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 55997,
+   "sha256": "5faebb0faf4b11b448261e4605a58591cc9cc49ab5316939418fecadf6bb782e"
+  },
+  {
+   "file": "kinemixer-velocity_trajair_H60_s42.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75683,
+   "sha256": "e2261c059fe3b13d697bf7ab4620b8873e184389fae08f1f73670d0defbb7023"
+  },
+  {
+   "file": "kinemixer-velocity_trajair_H60_s123.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75683,
+   "sha256": "60eb201cdf72b0ddb77a33277609668eb91a28ee54d2c55f7d4fcb4c46d1e3e1"
+  },
+  {
+   "file": "kinemixer-velocity_trajair_H60_s456.pt",
+   "name": "KineMixer (velocity)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "velocity",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75683,
+   "sha256": "5a095cfebde5590df7b4ec889127f2b377c7c13da4875e230f1e4bb8033bff30"
+  },
+  {
+   "file": "kinemixer-noise_tartanaviation_H30_s42.pt",
+   "name": "KineMixer [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 73853,
+   "sha256": "b1744862e8c0667af58691e023b3156aa8b10ec60cfdc2929fd9902aaaa394e0"
+  },
+  {
+   "file": "kinemixer-noise_tartanaviation_H30_s123.pt",
+   "name": "KineMixer [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 73853,
+   "sha256": "663563a25c34827b83a2bdf7f556ce7d477529057b295008e5db1d1da12ee03a"
+  },
+  {
+   "file": "kinemixer-noise_tartanaviation_H30_s456.pt",
+   "name": "KineMixer [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 73853,
+   "sha256": "89842b7bd79b89f9b8398e1d18a7971ee1b4d580efd9013f57c2c11da98d1577"
+  },
+  {
+   "file": "kinemixer-noise_tartanaviation_H60_s42.pt",
+   "name": "KineMixer [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 75683,
+   "sha256": "fb14bf5ae238ce1a95d3b86600590a944916ad0f77bd7030235181912ad4bc11"
+  },
+  {
+   "file": "kinemixer-noise_tartanaviation_H60_s123.pt",
+   "name": "KineMixer [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 75683,
+   "sha256": "c5dd4c80fc18a60c2240b02cd96f71ad2fb03699fc01584186388e7730a3960b"
+  },
+  {
+   "file": "kinemixer-noise_tartanaviation_H60_s456.pt",
+   "name": "KineMixer [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 75683,
+   "sha256": "0e8ee537381e940bc2ba33ca6981d711ce0667d7dfd6f5f557a9b161ac10b27e"
+  },
+  {
+   "file": "kinemixer-noise_trajair_H30_s42.pt",
+   "name": "KineMixer [noise]",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 73853,
+   "sha256": "1b14b73aafce2c422cb9eb99f6e8539133938824bbb8bd02b5c87ce735decf4d"
+  },
+  {
+   "file": "kinemixer-noise_trajair_H30_s123.pt",
+   "name": "KineMixer [noise]",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 73853,
+   "sha256": "b320c09fa1486f496c95f0ee9d95751bffe5ed63af2bc201276c852ce85eb279"
+  },
+  {
+   "file": "kinemixer-noise_trajair_H30_s456.pt",
+   "name": "KineMixer [noise]",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 73853,
+   "sha256": "06cfe29fa017e80855408189a74b0e823db78707bffe1a4daa4f37445d04566b"
+  },
+  {
+   "file": "kinemixer-noise_trajair_H60_s42.pt",
+   "name": "KineMixer [noise]",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 75683,
+   "sha256": "14b4de7a9365ecc46c2222d40313533801ea534a8bac4192e39aed33587e8191"
+  },
+  {
+   "file": "kinemixer-noise_trajair_H60_s123.pt",
+   "name": "KineMixer [noise]",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 75683,
+   "sha256": "9d43f3380b7b492a550c9efb9960d04d0d35526d7c42e4ea306b68662b36114f"
+  },
+  {
+   "file": "kinemixer-noise_trajair_H60_s456.pt",
+   "name": "KineMixer [noise]",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": true,
+   "parameters": 75683,
+   "sha256": "5513936771e7f3eb347faf6594b326f05479252a247052bb975afafe9fd2b484"
+  },
+  {
+   "file": "tsmixer_tartanaviation_H10_s42.pt",
+   "name": "TSMixer",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 49951,
+   "sha256": "3e49a3ed95e2169135a67a9951f15ee6d933cc6cf603b5413a53740b88bac751"
+  },
+  {
+   "file": "tsmixer_tartanaviation_H10_s123.pt",
+   "name": "TSMixer",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 49951,
+   "sha256": "c8ae04ec6e6fc93f0e16e2be835fb10b3b61768e86c8b49a4fd05471019af093"
+  },
+  {
+   "file": "tsmixer_tartanaviation_H10_s456.pt",
+   "name": "TSMixer",
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 49951,
+   "sha256": "19aa55b5312f52030b3194cdcfbefde297e5ad33fe31ad21d9e2f85d78c7ae8b"
+  },
+  {
+   "file": "tsmixer_tartanaviation_H20_s42.pt",
+   "name": "TSMixer",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 50561,
+   "sha256": "8f6cc882c9cc918f892f9773ad432be2bd7f1bc8c0b3d659275917d46474fa8c"
+  },
+  {
+   "file": "tsmixer_tartanaviation_H20_s123.pt",
+   "name": "TSMixer",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 50561,
+   "sha256": "9ae5f12d834a0408cf95086a90e77a15cfbc3ca673ce9aeb31692156667c7d7d"
+  },
+  {
+   "file": "tsmixer_tartanaviation_H20_s456.pt",
+   "name": "TSMixer",
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 50561,
+   "sha256": "2589b8200b766e8d8900d36b53818a068696249a696cda7f29856399aff9ced9"
+  },
+  {
+   "file": "tsmixer_tartanaviation_H30_s42.pt",
+   "name": "TSMixer",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 51171,
+   "sha256": "a864c502ea89b474e2358fbbea67f1e3ed8ebe03114ef68f9b959926424c7f5b"
+  },
+  {
+   "file": "tsmixer_tartanaviation_H30_s123.pt",
+   "name": "TSMixer",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 51171,
+   "sha256": "4388faa1f85c276619603e349d810ae68c2d8b89c4d98228ce85bab09a56cefc"
+  },
+  {
+   "file": "tsmixer_tartanaviation_H30_s456.pt",
+   "name": "TSMixer",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 51171,
+   "sha256": "9a96d6e171418f5fffe0b7e74eedff901bcaaf7e240b67afa095f1775118d06a"
+  },
+  {
+   "file": "tsmixer_tartanaviation_H60_s42.pt",
+   "name": "TSMixer",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 53001,
+   "sha256": "8384e6023ade06629daabeb66031a09fd68596e8b0c875f2f84ffdd34cdf5213"
+  },
+  {
+   "file": "tsmixer_tartanaviation_H60_s123.pt",
+   "name": "TSMixer",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 53001,
+   "sha256": "f767e807fdfe7ec0a7dd6be565f3fd079444f339d868de2a9799ebc2d118c020"
+  },
+  {
+   "file": "tsmixer_tartanaviation_H60_s456.pt",
+   "name": "TSMixer",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 53001,
+   "sha256": "6a623400a619a8548d9c4f4a6a566389a668689ab2dd64135108d16363ed0018"
+  },
+  {
+   "file": "tsmixer_trajair_H10_s42.pt",
+   "name": "TSMixer",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 49951,
+   "sha256": "1f35da1d61ce5c570cdde7c4e46093bf66746be5aa5d56284b3a24d7863bd090"
+  },
+  {
+   "file": "tsmixer_trajair_H10_s123.pt",
+   "name": "TSMixer",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 49951,
+   "sha256": "abafa69b03e29121233829ace6fe3ce7f641c5d7521c16bc3ccd26ededd38b26"
+  },
+  {
+   "file": "tsmixer_trajair_H10_s456.pt",
+   "name": "TSMixer",
+   "dataset": "trajair",
+   "horizon": 10,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 49951,
+   "sha256": "38cd66eec60b4804a109b951ec239693a94e5f1cf3f7e6a8a12d1ce8dbb9d25f"
+  },
+  {
+   "file": "tsmixer_trajair_H20_s42.pt",
+   "name": "TSMixer",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 50561,
+   "sha256": "c49b554356ac250fe21f96a9855d713164a23ee4b8216d46e3cfeebe8a78487f"
+  },
+  {
+   "file": "tsmixer_trajair_H20_s123.pt",
+   "name": "TSMixer",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 50561,
+   "sha256": "d551a4cdff30c8b6f53c2840826bfb77fa15c8297d41928a5255db876a4f07e0"
+  },
+  {
+   "file": "tsmixer_trajair_H20_s456.pt",
+   "name": "TSMixer",
+   "dataset": "trajair",
+   "horizon": 20,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 50561,
+   "sha256": "1d7e04c42f710822b33d209bffd6b2bb4aacfcc2358d0184107913ff8d0c2031"
+  },
+  {
+   "file": "tsmixer_trajair_H30_s42.pt",
+   "name": "TSMixer",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 51171,
+   "sha256": "0eff12ec76f835c460c563dd41a4c7c7287e00da495642125c0d8427e22fe801"
+  },
+  {
+   "file": "tsmixer_trajair_H30_s123.pt",
+   "name": "TSMixer",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 51171,
+   "sha256": "04aad1267e2cd2aa0b4d9d1c3b58627a4b20b496138b25cd5a8335032b4e16bf"
+  },
+  {
+   "file": "tsmixer_trajair_H30_s456.pt",
+   "name": "TSMixer",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 51171,
+   "sha256": "c034f550a90740600c7b373aa0abff49169428bc932a297c9155ebcf977dc1ec"
+  },
+  {
+   "file": "tsmixer_trajair_H60_s42.pt",
+   "name": "TSMixer",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 53001,
+   "sha256": "d68006cfa1b0d64eee1ccfe971bb4edbaf77579fa543274946bd11061438f295"
+  },
+  {
+   "file": "tsmixer_trajair_H60_s123.pt",
+   "name": "TSMixer",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 53001,
+   "sha256": "08e2c342e96631307477164e90a38881de6b19a83ad0736d13b525cc3c5405ee"
+  },
+  {
+   "file": "tsmixer_trajair_H60_s456.pt",
+   "name": "TSMixer",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 53001,
+   "sha256": "c314a0e5b998483917afe7a2238c1a6b637fd635fea5c2e29223c1d20f73f14b"
+  },
+  {
+   "file": "tsmixer-d-256_tartanaviation_H30_s42.pt",
+   "name": "TSMixer (d=256)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 256,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 100323,
+   "sha256": "46a9e69832cc8ff3a71a32ed12e16bf5f2a7e0c02421820815659f8236375538"
+  },
+  {
+   "file": "tsmixer-d-256_tartanaviation_H30_s123.pt",
+   "name": "TSMixer (d=256)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 256,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 100323,
+   "sha256": "ceea3756a601734d2a5e3cf2320bd503476d3f105e8d930b69113edfd85426a2"
+  },
+  {
+   "file": "tsmixer-d-256_tartanaviation_H30_s456.pt",
+   "name": "TSMixer (d=256)",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 256,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 100323,
+   "sha256": "18ff754ce71f8a933dcf8d95959f14578fec9965d45591397221d34ef77bb5a8"
+  },
+  {
+   "file": "tsmixer-d-256_tartanaviation_H60_s42.pt",
+   "name": "TSMixer (d=256)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 256,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 102153,
+   "sha256": "e3ed039a1498df33066b3c3f1da4c214c03b8af6fceba87f3cb8a06e42f4131b"
+  },
+  {
+   "file": "tsmixer-d-256_tartanaviation_H60_s123.pt",
+   "name": "TSMixer (d=256)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 256,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 102153,
+   "sha256": "e11c282e5d87227c7b5f5b917182674e3d7bd6cc756c1337b24f86d116877f67"
+  },
+  {
+   "file": "tsmixer-d-256_tartanaviation_H60_s456.pt",
+   "name": "TSMixer (d=256)",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 256,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 102153,
+   "sha256": "6cce0247b16123cf7900181f462fcf6f416aff5aeb97570a1bc69b65ef7e7a69"
+  },
+  {
+   "file": "tsmixer-d-256_trajair_H30_s42.pt",
+   "name": "TSMixer (d=256)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 256,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 100323,
+   "sha256": "ab46ff4a6c6aeed678884dd2dc2980ac53f3a7e81b7645bb911254b6b29c135d"
+  },
+  {
+   "file": "tsmixer-d-256_trajair_H30_s123.pt",
+   "name": "TSMixer (d=256)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 256,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 100323,
+   "sha256": "b5ceb9ec6d99d0fbe8c793502878aab1b1f32951ac1c7467f2eff6fda4d963d3"
+  },
+  {
+   "file": "tsmixer-d-256_trajair_H30_s456.pt",
+   "name": "TSMixer (d=256)",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 256,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 100323,
+   "sha256": "11b199c2a117ed3233834d37b3abaf7cccd1259d3eab9a789fc8673d71738efc"
+  },
+  {
+   "file": "tsmixer-d-256_trajair_H60_s42.pt",
+   "name": "TSMixer (d=256)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 256,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 102153,
+   "sha256": "9a7c20c51a3a2e0c0e98c779f741285f062616bbe5ed400cfccb5a598f640e08"
+  },
+  {
+   "file": "tsmixer-d-256_trajair_H60_s123.pt",
+   "name": "TSMixer (d=256)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 256,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 102153,
+   "sha256": "bdace5eadf32e750d84b25697dfa431e8f3dde9963ac9eafae1208a858d6d60c"
+  },
+  {
+   "file": "tsmixer-d-256_trajair_H60_s456.pt",
+   "name": "TSMixer (d=256)",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 256,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 102153,
+   "sha256": "8e193fb87d1db799d752acaaff83487529c33138dd198624cbe219bc254d999c"
+  },
+  {
+   "file": "tsmixer-noise_tartanaviation_H30_s42.pt",
+   "name": "TSMixer [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": true,
+   "parameters": 51171,
+   "sha256": "f3717ce2c43178cb928d8c40af1a47b079ac6d3751790d0567e2de4daeb665ee"
+  },
+  {
+   "file": "tsmixer-noise_tartanaviation_H30_s123.pt",
+   "name": "TSMixer [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": true,
+   "parameters": 51171,
+   "sha256": "7cc2fe47bb66e72bbf963ddbd871afe89f1b230b4cbfd60bb376b32d4af82f62"
+  },
+  {
+   "file": "tsmixer-noise_tartanaviation_H30_s456.pt",
+   "name": "TSMixer [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": true,
+   "parameters": 51171,
+   "sha256": "fc6f6ffc7b76389d78e224ac7b707a9207869d2f187274794e2a5cda912a2fb8"
+  },
+  {
+   "file": "tsmixer-noise_tartanaviation_H60_s42.pt",
+   "name": "TSMixer [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": true,
+   "parameters": 53001,
+   "sha256": "af4bcf01ca4f3c92076b0d0c7169e360807b985dae23593fd38012cd34fbf6ac"
+  },
+  {
+   "file": "tsmixer-noise_tartanaviation_H60_s123.pt",
+   "name": "TSMixer [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": true,
+   "parameters": 53001,
+   "sha256": "85835a4b49313b8fb7ce8c1588d36b7747525c28a08d9cc07cf829a134202b02"
+  },
+  {
+   "file": "tsmixer-noise_tartanaviation_H60_s456.pt",
+   "name": "TSMixer [noise]",
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": true,
+   "parameters": 53001,
+   "sha256": "dcdeb92a423bb45bab2d1e91b975e6c2b5384eb7a9339e66476ac51c0b3db1f1"
+  },
+  {
+   "file": "tsmixer-noise_trajair_H30_s42.pt",
+   "name": "TSMixer [noise]",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": true,
+   "parameters": 51171,
+   "sha256": "6a0739e9aa7d8f505ddae80fea500880be14a2f82a9c0fcf325ca1d20f361b4f"
+  },
+  {
+   "file": "tsmixer-noise_trajair_H30_s123.pt",
+   "name": "TSMixer [noise]",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": true,
+   "parameters": 51171,
+   "sha256": "9d322701b9081366792690e86b44ed616f82a47f189b9b4bd5a44b33b237a645"
+  },
+  {
+   "file": "tsmixer-noise_trajair_H30_s456.pt",
+   "name": "TSMixer [noise]",
+   "dataset": "trajair",
+   "horizon": 30,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": true,
+   "parameters": 51171,
+   "sha256": "d5afd00111c51f1e3966b59e57850e7e5217f9bb9acec04bd75485d90067c52c"
+  },
+  {
+   "file": "tsmixer-noise_trajair_H60_s42.pt",
+   "name": "TSMixer [noise]",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": true,
+   "parameters": 53001,
+   "sha256": "4e979aeb0dc703c86963267e93eeb4dc60673eda3fbb2bc144dacd007129f9cf"
+  },
+  {
+   "file": "tsmixer-noise_trajair_H60_s123.pt",
+   "name": "TSMixer [noise]",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": true,
+   "parameters": 53001,
+   "sha256": "d9e82d77a9a61e4a77532af18ccca8c6c81623f5aa1add7a5be7dff2cb007ab0"
+  },
+  {
+   "file": "tsmixer-noise_trajair_H60_s456.pt",
+   "name": "TSMixer [noise]",
+   "dataset": "trajair",
+   "horizon": 60,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": true,
+   "parameters": 53001,
+   "sha256": "c2c5645775bc92902ae1a85f3b996ea20ec049ff02be541eb025afe4b4efa201"
+  }
+ ],
+ "extrapolation": [
+  {
+   "name": "Constant acceleration",
+   "order": 2,
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "window": 20
+  },
+  {
+   "name": "Constant velocity",
+   "order": 1,
+   "dataset": "tartanaviation",
+   "horizon": 10,
+   "window": 10
+  },
+  {
+   "name": "Constant acceleration",
+   "order": 2,
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "window": 20
+  },
+  {
+   "name": "Constant velocity",
+   "order": 1,
+   "dataset": "tartanaviation",
+   "horizon": 20,
+   "window": 10
+  },
+  {
+   "name": "Constant acceleration",
+   "order": 2,
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "window": 20
+  },
+  {
+   "name": "Constant velocity",
+   "order": 1,
+   "dataset": "tartanaviation",
+   "horizon": 30,
+   "window": 10
+  },
+  {
+   "name": "Constant acceleration",
+   "order": 2,
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "window": 20
+  },
+  {
+   "name": "Constant velocity",
+   "order": 1,
+   "dataset": "tartanaviation",
+   "horizon": 60,
+   "window": 10
+  },
+  {
+   "name": "Constant acceleration",
+   "order": 2,
+   "dataset": "trajair",
+   "horizon": 10,
+   "window": 20
+  },
+  {
+   "name": "Constant velocity",
+   "order": 1,
+   "dataset": "trajair",
+   "horizon": 10,
+   "window": 5
+  },
+  {
+   "name": "Constant acceleration",
+   "order": 2,
+   "dataset": "trajair",
+   "horizon": 20,
+   "window": 20
+  },
+  {
+   "name": "Constant velocity",
+   "order": 1,
+   "dataset": "trajair",
+   "horizon": 20,
+   "window": 5
+  },
+  {
+   "name": "Constant acceleration",
+   "order": 2,
+   "dataset": "trajair",
+   "horizon": 30,
+   "window": 20
+  },
+  {
+   "name": "Constant velocity",
+   "order": 1,
+   "dataset": "trajair",
+   "horizon": 30,
+   "window": 5
+  },
+  {
+   "name": "Constant acceleration",
+   "order": 2,
+   "dataset": "trajair",
+   "horizon": 60,
+   "window": 20
+  },
+  {
+   "name": "Constant velocity",
+   "order": 1,
+   "dataset": "trajair",
+   "horizon": 60,
+   "window": 5
+  }
+ ]
+}
