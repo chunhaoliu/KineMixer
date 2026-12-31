@@ -1,4 +1,5 @@
-"""Time of one forecast for one aircraft on one CPU thread (H = 30, median and 95th percentile). Needs an idle machine.
+"""Time of one forecast for one aircraft on one CPU thread (H = 30, median and 95th percentile). Needs an idle machine;
+results/latency.json was measured with the process bound to one performance core and boost frequencies disabled.
 
     python scripts/latency.py
 """

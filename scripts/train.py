@@ -15,7 +15,7 @@ from pathlib import Path
 import numpy as np
 import torch
 
-from common import DATASETS, HORIZONS, ROOT
+from common import ALL, HORIZONS, ROOT
 from kinemixer.data import Windows
 from kinemixer.metrics import aircraft_errors, distance, per_aircraft, predict
 from kinemixer.models import INPUTS, build
@@ -24,7 +24,7 @@ from kinemixer.models import INPUTS, build
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--data", type=Path, default=ROOT / "data")
-    p.add_argument("--dataset", choices=DATASETS, required=True)
+    p.add_argument("--dataset", choices=ALL, required=True)
     p.add_argument("--horizon", type=int, choices=HORIZONS, required=True)
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--model", choices=["KineMixer", "TSMixer"], default="KineMixer")

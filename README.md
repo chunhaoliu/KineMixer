@@ -22,7 +22,7 @@ to the last observation are embedded in 32 channels and processed by three TSMix
 | `scripts/transfer.py`, `scripts/degraded.py` | transfer between the datasets, degraded reception |
 | `scripts/latency.py` | CPU time of one forecast |
 | `scripts/reproduce_tables.py` | recomputes every error in Tables 3-8 of the paper for all compared methods |
-| `checkpoints/` | 204 trained networks (KineMixer, its input and width controls, TSMixer; three seeds) and `index.json` |
+| `checkpoints/` | 240 trained networks (KineMixer, its input and width controls, TSMixer; three seeds) and `index.json` |
 | `results/` | error sums per test aircraft, run and metric for all compared methods, transfer, degraded reception, running times, printed cells |
 | `CONFIGS.md` | protocol, selected settings of every method, format of the result files |
 
@@ -36,7 +36,8 @@ Python 3.12, `pip install -r requirements.txt`.
 ```bash
 python -m unittest discover -s tests -t .
 python scripts/reproduce_tables.py                     # needs neither data nor GPU
-python scripts/prepare_data.py --trajair <TrajAir 111_days folder> --tartan-zip <TartanAviation kbtp/processed.zip> --output data
+python scripts/prepare_data.py --trajair <TrajAir 111_days folder> --tartan-zip <TartanAviation kbtp/processed.zip> \
+    --nantes <nantes_2020_2023.sql.gz> --output data
 python scripts/evaluate.py --data data --names KineMixer
 python scripts/transfer.py --data data --names KineMixer
 python scripts/degraded.py --data data --names KineMixer "KineMixer [noise]"
@@ -50,7 +51,9 @@ released one up to the spread between seeds.
 ## Data
 
 The recordings are not redistributed. TrajAir: <https://theairlab.org/trajair/>; TartanAviation:
-<https://github.com/castacks/TartanAviation> (ADS-B recordings of KBTP). Please cite their authors and follow their licenses.
+<https://github.com/castacks/TartanAviation> (ADS-B recordings of KBTP); Nantes Atlantique: A. Radi,
+<https://doi.org/10.5281/zenodo.13896127> (CC BY 4.0). Transfer and degraded
+reception are tested on the first two. Please cite their authors and follow their licenses.
 
 ## License
 

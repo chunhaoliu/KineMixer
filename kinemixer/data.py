@@ -5,9 +5,9 @@ cut at time gaps and at gross jumps (>300 m horizontal or >100 m vertical in one
 than 120 points are discarded. Windows of 60 observed + 60 future points start every 15 points; identical
 windows of the same aircraft are removed. Aircraft are assigned to train/val/test (70/15/15) by a fixed
 SHA-256 rule. Normalization uses the per-axis mean and standard deviation of the training points.
-All horizons share the same window origins.
+All horizons share the same window origins. The Nantes data are built from raw reports by build_nantes.
 """
-import collections, hashlib, io, json, zipfile
+import collections, hashlib, io, json, re, zipfile, zlib
 from pathlib import Path
 
 import numpy as np
@@ -93,6 +93,94 @@ def build(name, source, output):
     return dict(points=total, segments=len(segments), windows=dict(counts))
 
 
+def _nantes_reports(archive, longitude=-1.6107, latitude=47.153, runway=27.5, radius=25000., ceiling=3000.):
+    """Yield (aircraft address, time, x, y, z) of the airborne reports of 2023 near the airport. The SQL dump is read as text."""
+    inflate, tail, table, aircraft = zlib.decompressobj(31), b"", b"", {}
+    pattern = re.compile(rb"^\d+\t(\d+)\t(2023[^\t]*)\+00\t([0-9A-F]{66})\t[^\t\n]*\t[^\t\n]*\t(?!t$)[^\t\n]+$", re.M)
+    a = np.radians(runway)
+    with open(archive, "rb") as handle:
+        while block := handle.read(1 << 22):
+            text = tail + inflate.decompress(block)
+            end = text.rfind(b"\n") + 1
+            text, tail = text[:end], text[end:]
+            if table != b"public.positions":
+                for line in text.split(b"\n"):
+                    if line.startswith(b"COPY "):
+                        table = line.split()[1]
+                    elif table == b"public.flights" and b"\t" in line:
+                        row = line.split(b"\t")
+                        aircraft[row[0]] = -1 if row[1] == b"\\N" else int(row[1], 16)
+            rows = [r for r in pattern.findall(text) if aircraft[r[0]] >= 0]      # only position rows have this form
+            if not rows:
+                continue
+            q = np.frombuffer(bytes.fromhex(b"".join(r[2][18:] for r in rows).decode()), "<f8").reshape(-1, 3)
+            east, north = (q[:, 0] - longitude) * 111320 * np.cos(np.radians(latitude)), (q[:, 1] - latitude) * 111195
+            x, y = east * np.sin(a) + north * np.cos(a), -east * np.cos(a) + north * np.sin(a)      # x along runway 03/21
+            keep = np.flatnonzero((np.hypot(x, y) < radius) & (q[:, 2] < ceiling) & np.isfinite(q).all(axis=1))
+            if len(keep):
+                stamp = np.array([rows[i][1] for i in keep]).astype("U26").astype("datetime64[us]")
+                yield np.array([aircraft[rows[i][0]] for i in keep]), stamp.astype("i8") / 1e6, np.c_[x[keep], y[keep], q[keep, 2]]
+    if not inflate.eof:
+        raise ValueError("the archive is incomplete")
+
+
+def build_nantes(archive, output, max_gap=30):
+    """Nantes Atlantique, 2023, from the public archive of raw reports (nantes_2020_2023.sql.gz).
+
+    Reports are averaged in each second and seconds without a report are filled linearly; tracks are cut at gaps above 30 s and at
+    the same jumps as above. A segment starts and ends with a received second. received.npy marks the seconds with a report.
+    """
+    output = Path(output)
+    output.mkdir(parents=True, exist_ok=False)
+    aircraft, time, points = (np.concatenate(part) for part in zip(*_nantes_reports(archive)))
+    order = np.lexsort((time, aircraft))
+    aircraft, time, points = aircraft[order], time[order], points[order]
+    second = np.floor(time).astype(np.int64)
+    first = np.r_[True, (np.diff(aircraft) != 0) | (np.diff(second) != 0)]
+    group = np.cumsum(first) - 1
+    points = np.stack([np.bincount(group, points[:, i]) for i in range(3)], axis=1) / np.bincount(group)[:, None]
+    aircraft, second = aircraft[first], second[first]
+    positions, received, segments, origins, seen, total = [], [], [], [], set(), 0
+    counts = collections.Counter()
+    cuts = np.flatnonzero((np.diff(aircraft) != 0) | (np.diff(second) > max_gap)) + 1
+    for source_index, index in enumerate(np.split(np.arange(len(second)), cuts)):
+        clock = np.arange(second[index[0]], second[index[-1]] + 1)
+        track = np.stack([np.interp(clock, second[index], points[index, i]) for i in range(3)], axis=1)
+        flag, step, aid = np.isin(clock, second[index]), np.diff(track, axis=0), int(aircraft[index[0]])
+        jumps = np.flatnonzero((np.linalg.norm(step[:, :2], axis=1) > 300) | (np.abs(step[:, 2]) > 100)) + 1
+        bounds, code = np.r_[0, jumps, len(clock)], split_code(aid)
+        for lo, hi in zip(bounds[:-1], bounds[1:]):
+            inside = np.flatnonzero(flag[lo:hi])
+            if not len(inside):
+                continue
+            lo, hi = lo + inside[0], lo + inside[-1] + 1
+            if hi - lo < WINDOW:
+                continue
+            seg = track[lo:hi].astype(np.float32)
+            segments.append((total, int(hi - lo), aid, code, source_index, int(clock[lo])))
+            positions.append(seg)
+            received.append(flag[lo:hi])
+            for offset in range(0, hi - lo - WINDOW + 1, STRIDE):
+                key = hashlib.sha256(str(aid).encode() + b"|" + seg[offset:offset + WINDOW].tobytes()).digest()
+                if key in seen:
+                    continue
+                seen.add(key)
+                origins.append((total + offset, len(segments) - 1, code))
+                counts[SPLITS[code]] += 1
+            total += int(hi - lo)
+    positions, segments = np.concatenate(positions), np.asarray(segments, dtype=np.int64)
+    np.save(output / "positions.npy", positions, allow_pickle=False)
+    np.save(output / "received.npy", np.concatenate(received), allow_pickle=False)
+    np.save(output / "segments.npy", segments, allow_pickle=False)
+    np.save(output / "origins.npy", np.asarray(origins, dtype=np.int64), allow_pickle=False)
+    train = positions[np.repeat(segments[:, 3], segments[:, 1]) == 0].astype(np.float64)
+    mean, var = train.mean(axis=0), train.var(axis=0)
+    scaler = dict(mean=mean.tolist(), var=var.tolist(), scale=np.sqrt(var).tolist(), n_samples_seen=len(train), n_features_in=3,
+                  split="train", fit_scope="retained source points, not repeated overlapping windows")
+    (output / "scaler.json").write_text(json.dumps(scaler, indent=2), encoding="utf-8")
+    return dict(points=total, segments=len(segments), windows=dict(counts))
+
+
 def sha256(path):
     h = hashlib.sha256()
     with open(path, "rb") as f:
@@ -114,7 +202,7 @@ class Windows:
         origins = origins[origins[:, 2] == SPLITS.index(split)]
         self.start, self.segment = origins[:, 0], origins[:, 1]
         self.aircraft = np.unique(self.segments[self.segment, 2], return_inverse=True)[1]
-        self._received = None
+        self._received = np.load(directory / "received.npy") if (directory / "received.npy").exists() else None      # Nantes: known
 
     def __len__(self):
         return len(self.start)
@@ -135,7 +223,7 @@ class Windows:
 
         The published 1 Hz tracks are linearly interpolated between reports, so an interpolated point has no horizontal
         second difference. A point counts as received if |second difference| > 0.05 m in x or y, or if the aircraft is
-        (almost) standing still. Segment ends cannot be judged and are False here.
+        (almost) standing still. Segment ends cannot be judged and are False here. For Nantes the flags of the build are used.
         """
         if self._received is None:
             xy = np.asarray(self.positions[:, :2], dtype=np.float64)

@@ -1,21 +1,23 @@
 """Evaluate the released checkpoints and the two extrapolation references on the test windows and compare with results/.
 
-    python scripts/evaluate.py --data data [--names KineMixer]
+    python scripts/evaluate.py --data data [--names KineMixer] [--datasets nantes]
 """
 import sys
 
 import numpy as np
 
-from common import Comparison, DATASETS, HORIZONS, INDEX, arguments, checkpoints, load
+from common import ALL, Comparison, HORIZONS, INDEX, arguments, checkpoints, load
 from kinemixer.data import Windows
 from kinemixer.metrics import aircraft_errors, distance, per_aircraft, predict
 from kinemixer.models import extrapolate
 
 
 def main():
-    a = arguments(__doc__).parse_args()
+    p = arguments(__doc__)
+    p.add_argument("--datasets", nargs="*", choices=ALL, default=ALL)
+    a = p.parse_args()
     comparison = Comparison("per_aircraft.npz")
-    for dataset in DATASETS:
+    for dataset in a.datasets:
         test = Windows(a.data / dataset, "test")
         history = test.history()
         for horizon in HORIZONS:

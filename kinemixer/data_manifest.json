@@ -38,5 +38,27 @@
    "val": 235,
    "test": 198
   }
+ },
+ "nantes": {
+  "artifact_sha256": {
+   "origins.npy": "33f3fe75519b15072f5f2bbfb279e7ce9ee11c0a6b7220737c6d04f0e3cdfe39",
+   "positions.npy": "02cffedf9d34e3390c155f6dbd5f45f923b0f0e92d06bb065c126d2b5377a113",
+   "received.npy": "858e0f8ecdfd8e4850da6712c2a48f0a2a3b110bc129f630ced81d6bec1d4e9d",
+   "scaler.json": "645416ecc2df5fcc4d3354880a255c7ecce2bbdbb48ec70e7f40badb8c80fc3f",
+   "segments.npy": "c848197a7ef02832e88fcd987db25facc5acc882808486224c9d3b6d058c816e"
+  },
+  "source_sha256": "d29834f226a47ba25f33d9bea15fa4552cc84e9bf44936f25e2ae0bfb284f36c",
+  "retained_points": 17242543,
+  "retained_segments": 58739,
+  "windows": {
+   "train": 531680,
+   "val": 96262,
+   "test": 83005
+  },
+  "aircraft": {
+   "train": 1665,
+   "val": 341,
+   "test": 308
+  }
  }
 }

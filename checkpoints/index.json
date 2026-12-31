@@ -3371,6 +3371,594 @@
    "noise_trained": true,
    "parameters": 53001,
    "sha256": "c2c5645775bc92902ae1a85f3b996ea20ec049ff02be541eb025afe4b4efa201"
+  },
+  {
+   "file": "kinemixer_nantes_H10_s42.pt",
+   "name": "KineMixer",
+   "dataset": "nantes",
+   "horizon": 10,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72633,
+   "sha256": "2e16317b8bfa8e04d0bf773f2e000b1b33fe10d06557b6dbd3ba8edeed3d13c9"
+  },
+  {
+   "file": "kinemixer_nantes_H10_s123.pt",
+   "name": "KineMixer",
+   "dataset": "nantes",
+   "horizon": 10,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72633,
+   "sha256": "c0697d38d62dc772c48eabf38e150bb5f1b1bd35bb22347efabe3b76ec968575"
+  },
+  {
+   "file": "kinemixer_nantes_H10_s456.pt",
+   "name": "KineMixer",
+   "dataset": "nantes",
+   "horizon": 10,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72633,
+   "sha256": "bebe591684a417bc8f8033a2277345e72b1dce52ed9803010388758909790995"
+  },
+  {
+   "file": "kinemixer_nantes_H20_s42.pt",
+   "name": "KineMixer",
+   "dataset": "nantes",
+   "horizon": 20,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73243,
+   "sha256": "06ab26e95b342cc7c68348dab01e0f5aa52477f306c87011b21eb9147528c87b"
+  },
+  {
+   "file": "kinemixer_nantes_H20_s123.pt",
+   "name": "KineMixer",
+   "dataset": "nantes",
+   "horizon": 20,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73243,
+   "sha256": "2560f2c62b8ba38f75c70b611ab1068993b6ee9b8b26a75cb35d5ec3034d93b4"
+  },
+  {
+   "file": "kinemixer_nantes_H20_s456.pt",
+   "name": "KineMixer",
+   "dataset": "nantes",
+   "horizon": 20,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73243,
+   "sha256": "f9f04af3546c85d484528693f5c3e934b0e9de242b40cf430dbba05f6dd7d9a4"
+  },
+  {
+   "file": "kinemixer_nantes_H30_s42.pt",
+   "name": "KineMixer",
+   "dataset": "nantes",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73853,
+   "sha256": "3f1c2e3c90e9981e9652f225593fe34a63279e90060bad627252cab7b4a17a25"
+  },
+  {
+   "file": "kinemixer_nantes_H30_s123.pt",
+   "name": "KineMixer",
+   "dataset": "nantes",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73853,
+   "sha256": "179270b30b9801f1816c8ee8a88630db47281461ad1e37bdf03067037bedcc81"
+  },
+  {
+   "file": "kinemixer_nantes_H30_s456.pt",
+   "name": "KineMixer",
+   "dataset": "nantes",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73853,
+   "sha256": "1d5b45bd4e8e96dc82a18258599713fe14c811387af051016cd8c5479f45ba8b"
+  },
+  {
+   "file": "kinemixer_nantes_H60_s42.pt",
+   "name": "KineMixer",
+   "dataset": "nantes",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75683,
+   "sha256": "c738a24335799e054ad764784398a5127d9019a100e642a266f499b2f4d226b7"
+  },
+  {
+   "file": "kinemixer_nantes_H60_s123.pt",
+   "name": "KineMixer",
+   "dataset": "nantes",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75683,
+   "sha256": "245ad730d08012e65d42a62273e1e7750a40d498aebc52629e8451a978673575"
+  },
+  {
+   "file": "kinemixer_nantes_H60_s456.pt",
+   "name": "KineMixer",
+   "dataset": "nantes",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "relative",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75683,
+   "sha256": "9237b1ad78507b05cfcc493d5458202528531b2d1b1fadab96c827bfb38be62d"
+  },
+  {
+   "file": "kinemixer-position_nantes_H10_s42.pt",
+   "name": "KineMixer (position)",
+   "dataset": "nantes",
+   "horizon": 10,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72537,
+   "sha256": "87c61f360ade755228cac2684dcf71f719314365991c90da42f3cd9de2051880"
+  },
+  {
+   "file": "kinemixer-position_nantes_H10_s123.pt",
+   "name": "KineMixer (position)",
+   "dataset": "nantes",
+   "horizon": 10,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72537,
+   "sha256": "77d68acfea380c6845713d69432e60ac0a1e2e1d8b0e0ddfc339db8ce507fcfb"
+  },
+  {
+   "file": "kinemixer-position_nantes_H10_s456.pt",
+   "name": "KineMixer (position)",
+   "dataset": "nantes",
+   "horizon": 10,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 72537,
+   "sha256": "6b5f77191ad985583b9ca978d307e37bd283c18facd95caeb5bb30c967e47033"
+  },
+  {
+   "file": "kinemixer-position_nantes_H20_s42.pt",
+   "name": "KineMixer (position)",
+   "dataset": "nantes",
+   "horizon": 20,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73147,
+   "sha256": "b051ccef8a84aa71a2599bfa5e74fca82c359f7e984483099533192c0598bb29"
+  },
+  {
+   "file": "kinemixer-position_nantes_H20_s123.pt",
+   "name": "KineMixer (position)",
+   "dataset": "nantes",
+   "horizon": 20,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73147,
+   "sha256": "b93473c1fd142d7292e08878396c0c933b0559f9384291e5b25051f6d5dcf866"
+  },
+  {
+   "file": "kinemixer-position_nantes_H20_s456.pt",
+   "name": "KineMixer (position)",
+   "dataset": "nantes",
+   "horizon": 20,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73147,
+   "sha256": "b355acfcce209fe82a575b9257a4cf5cf7ee1c9bd2420df1c94712c03fac4976"
+  },
+  {
+   "file": "kinemixer-position_nantes_H30_s42.pt",
+   "name": "KineMixer (position)",
+   "dataset": "nantes",
+   "horizon": 30,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73757,
+   "sha256": "3e218899311c4ee9bc1e230efd8ac24d5dd13dd3c7a23a7e0d828abe332eaaa9"
+  },
+  {
+   "file": "kinemixer-position_nantes_H30_s123.pt",
+   "name": "KineMixer (position)",
+   "dataset": "nantes",
+   "horizon": 30,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73757,
+   "sha256": "d173a162604abcf733e74169cb7a20be9e43c0fc842a36b216307f7f7a268345"
+  },
+  {
+   "file": "kinemixer-position_nantes_H30_s456.pt",
+   "name": "KineMixer (position)",
+   "dataset": "nantes",
+   "horizon": 30,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 73757,
+   "sha256": "18fc1905049f8bd00b11eb8b1276f2056a30c1009b3134cd1a153e07347d854d"
+  },
+  {
+   "file": "kinemixer-position_nantes_H60_s42.pt",
+   "name": "KineMixer (position)",
+   "dataset": "nantes",
+   "horizon": 60,
+   "seed": 42,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75587,
+   "sha256": "17fe3382dcdfcb1ab1a38a194943692f8f5407c8a958c37d64c6ec70ade4d527"
+  },
+  {
+   "file": "kinemixer-position_nantes_H60_s123.pt",
+   "name": "KineMixer (position)",
+   "dataset": "nantes",
+   "horizon": 60,
+   "seed": 123,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75587,
+   "sha256": "6c300f44a3bbc9d02dcce32bf37c5aa34de53b44440ea02e38de2124ad83ec79"
+  },
+  {
+   "file": "kinemixer-position_nantes_H60_s456.pt",
+   "name": "KineMixer (position)",
+   "dataset": "nantes",
+   "horizon": 60,
+   "seed": 456,
+   "model": "KineMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3,
+    "inputs": "position",
+    "channels": 32
+   },
+   "noise_trained": false,
+   "parameters": 75587,
+   "sha256": "4e91c6af65ac07b3dd1af5e212740c3716bcdb6b2c409d413f78057a919c09ed"
+  },
+  {
+   "file": "tsmixer_nantes_H10_s42.pt",
+   "name": "TSMixer",
+   "dataset": "nantes",
+   "horizon": 10,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 49951,
+   "sha256": "2afca3700a117235578679e28a2eaaf68af78acd0af5e92d4b6d97d40feb96b7"
+  },
+  {
+   "file": "tsmixer_nantes_H10_s123.pt",
+   "name": "TSMixer",
+   "dataset": "nantes",
+   "horizon": 10,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 49951,
+   "sha256": "8fcc847d7da73a2f6bc685ce920272c49c13a58212ea12090de0494a6173f40d"
+  },
+  {
+   "file": "tsmixer_nantes_H10_s456.pt",
+   "name": "TSMixer",
+   "dataset": "nantes",
+   "horizon": 10,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 49951,
+   "sha256": "d6ce81774efdd50b582977233e45ba189403be188942775303c5e0becd268ad0"
+  },
+  {
+   "file": "tsmixer_nantes_H20_s42.pt",
+   "name": "TSMixer",
+   "dataset": "nantes",
+   "horizon": 20,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 50561,
+   "sha256": "ff9babe1458dcdc39efae999ec78b112065a4f2ec6b065dd4ab37c42774bd101"
+  },
+  {
+   "file": "tsmixer_nantes_H20_s123.pt",
+   "name": "TSMixer",
+   "dataset": "nantes",
+   "horizon": 20,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 50561,
+   "sha256": "f1603b67848de6ca3720571cfdccf57362041afb24a65ba513e8c42bbec8d2f0"
+  },
+  {
+   "file": "tsmixer_nantes_H20_s456.pt",
+   "name": "TSMixer",
+   "dataset": "nantes",
+   "horizon": 20,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 50561,
+   "sha256": "6632bf4cd984f5e0beffbe9d09e932eda42824908d3664920b7ca857d7bea8c5"
+  },
+  {
+   "file": "tsmixer_nantes_H30_s42.pt",
+   "name": "TSMixer",
+   "dataset": "nantes",
+   "horizon": 30,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 51171,
+   "sha256": "05f8edf0053e9c4a09006d5c4ba6df6c87114210b6ee26fbd2c1b6d647eaccd4"
+  },
+  {
+   "file": "tsmixer_nantes_H30_s123.pt",
+   "name": "TSMixer",
+   "dataset": "nantes",
+   "horizon": 30,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 51171,
+   "sha256": "dbdc997aca068298dac8461fd8017c3407900d227d542c953d36c59c59fb5d49"
+  },
+  {
+   "file": "tsmixer_nantes_H30_s456.pt",
+   "name": "TSMixer",
+   "dataset": "nantes",
+   "horizon": 30,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 51171,
+   "sha256": "c3b8073ff0c183210362d7db9b2ca6a4fdfa97edbde9f24c075f2e8c69d1765e"
+  },
+  {
+   "file": "tsmixer_nantes_H60_s42.pt",
+   "name": "TSMixer",
+   "dataset": "nantes",
+   "horizon": 60,
+   "seed": 42,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 53001,
+   "sha256": "ef2eff74f55cbbf1fe9972a9410b58c3a29d61b9732633489a6eb329a3332942"
+  },
+  {
+   "file": "tsmixer_nantes_H60_s123.pt",
+   "name": "TSMixer",
+   "dataset": "nantes",
+   "horizon": 60,
+   "seed": 123,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 53001,
+   "sha256": "7e71fc3d931018e62b7725ca89aeccd806b3bc90b17ae5f4c03c26fa3ad93a55"
+  },
+  {
+   "file": "tsmixer_nantes_H60_s456.pt",
+   "name": "TSMixer",
+   "dataset": "nantes",
+   "horizon": 60,
+   "seed": 456,
+   "model": "TSMixer",
+   "settings": {
+    "d_model": 128,
+    "layers": 3
+   },
+   "noise_trained": false,
+   "parameters": 53001,
+   "sha256": "527055b1b924bc3e2b913e68fea75b37e7f5384e654b1bec071dc174e0b3548e"
   }
  ],
  "extrapolation": [
@@ -3485,6 +4073,62 @@
    "dataset": "trajair",
    "horizon": 60,
    "window": 5
+  },
+  {
+   "name": "Constant acceleration",
+   "order": 2,
+   "dataset": "nantes",
+   "horizon": 10,
+   "window": 20
+  },
+  {
+   "name": "Constant velocity",
+   "order": 1,
+   "dataset": "nantes",
+   "horizon": 10,
+   "window": 10
+  },
+  {
+   "name": "Constant acceleration",
+   "order": 2,
+   "dataset": "nantes",
+   "horizon": 20,
+   "window": 20
+  },
+  {
+   "name": "Constant velocity",
+   "order": 1,
+   "dataset": "nantes",
+   "horizon": 20,
+   "window": 10
+  },
+  {
+   "name": "Constant acceleration",
+   "order": 2,
+   "dataset": "nantes",
+   "horizon": 30,
+   "window": 20
+  },
+  {
+   "name": "Constant velocity",
+   "order": 1,
+   "dataset": "nantes",
+   "horizon": 30,
+   "window": 10
+  },
+  {
+   "name": "Constant acceleration",
+   "order": 2,
+   "dataset": "nantes",
+   "horizon": 60,
+   "window": 20
+  },
+  {
+   "name": "Constant velocity",
+   "order": 1,
+   "dataset": "nantes",
+   "horizon": 60,
+   "window": 10
   }
  ]
 }

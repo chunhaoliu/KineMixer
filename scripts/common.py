@@ -9,7 +9,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from kinemixer.models import build                 # noqa: E402
 
-DATASETS, HORIZONS, SEEDS = ("trajair", "tartanaviation"), (10, 20, 30, 60), (42, 123, 456)
+DATASETS, HORIZONS, SEEDS = ("trajair", "tartanaviation"), (10, 20, 30, 60), (42, 123, 456)   # transfer and degraded reception
+ALL = (*DATASETS, "nantes")
 INDEX = json.loads((ROOT / "checkpoints" / "index.json").read_text(encoding="utf-8"))
 
 
