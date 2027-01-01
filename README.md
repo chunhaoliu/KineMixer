@@ -6,7 +6,7 @@ Code, checkpoints and results for
 > surveillance reports*, manuscript submitted to Neurocomputing.
 
 KineMixer forecasts the next 10 to 60 s of an aircraft from its last 60 one-second positions. Position and position relative
-to the last observation are embedded in 32 channels and processed by three TSMixer blocks (72,633 to 75,683 parameters).
+to the last observation are embedded in 32 channels and processed by three mixer blocks (72,633 to 75,683 parameters).
 
 ## Contents
 
@@ -23,7 +23,7 @@ to the last observation are embedded in 32 channels and processed by three TSMix
 | `scripts/latency.py` | CPU time of one forecast |
 | `scripts/reproduce_tables.py` | recomputes every error in Tables 3-8 of the paper for all compared methods |
 | `checkpoints/` | 240 trained networks (KineMixer, its input and width controls, TSMixer; three seeds) and `index.json` |
-| `results/` | error sums per test aircraft, run and metric for all compared methods, transfer, degraded reception, running times, printed cells |
+| `results/` | error sums per test aircraft, run and metric for all compared methods, forecasts issued at a received position, transfer, degraded reception, running times, printed cells |
 | `CONFIGS.md` | protocol, selected settings of every method, format of the result files |
 
 The code of the other compared methods is not part of this repository; `CONFIGS.md` gives their sources and settings, and

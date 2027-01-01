@@ -114,6 +114,8 @@ Models trained with noisy histories use the setting selected on clean data for t
   with more than 5 m/s at both ends. `climb` to
   `low_speed` are motion groups of the history: altitude slope over the last 11 points above 1 or below -1 m/s; heading change between
   the last two 10 s intervals above 10 degrees at more than 5 m/s. `ADE_all` scores all targets, interpolated ones included.
+- `results/received_origin.npz`: ADE sums and counts as in `per_aircraft.npz` over the windows whose last history position was
+  received (last two rows of Table 3).
 - `results/transfer.npz`: the key names the training dataset; the rows are all windows and, at H = 30, covered and not covered windows.
 - `results/degraded.npz`: rows as in `conditions|horizon`; `[noise]` marks networks trained with noisy histories.
 - `results/latency.json`: milliseconds for one aircraft on one CPU thread (H = 30, TrajAir, seed 42); medians over five runs on one

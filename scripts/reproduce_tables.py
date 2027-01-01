@@ -17,7 +17,7 @@ from kinemixer.metrics import aircraft_errors, holm, p_value                    
 
 T, C, N = "trajair", "tartanaviation", "nantes"
 H, SEEDS, OURS = (10, 20, 30, 60), (42, 123, 456), "KineMixer"
-R, X, G = (np.load(ROOT / "results" / f"{n}.npz") for n in ("per_aircraft", "transfer", "degraded"))
+R, X, G, O = (np.load(ROOT / "results" / f"{n}.npz") for n in ("per_aircraft", "transfer", "degraded", "received_origin"))
 METRICS, KV = list(R["metrics"]), "KineMixer (relative position, velocity)"
 PREDICTORS = ["WTFTP+ (selected)", "WTFTP+ (published)", "FlightBERT++", "M2FlightNet (selected)", "M2FlightNet (published rate)", "LightTDI", "IDEA-FastTEN", "CoDRE-Net"]
 
@@ -45,6 +45,10 @@ def column(get, names):
 def tables():
     main = lambda metric, rows, horizons, data=(T, C): [column(lambda n: errors(R, d, h, n, METRICS.index(metric)), rows) for d in data for h in horizons]
     out = {"Table 3": main("ADE", PREDICTORS + ["Constant velocity", "Constant acceleration"], H, (T, C, N))}
+    received = [column(lambda n: errors(O, d, h, n, 0), PREDICTORS) for d in (T, C, N) for h in H]      # windows whose last history position was received
+    for printed, c in zip(out["Table 3"], received):
+        printed["Best flight predictor (received origin)"] = min((c[n] for n in PREDICTORS), key=lambda v: float(v.strip("+")))
+        printed["KineMixer (received origin)"] = c[OURS]
     out["Table 4"] = [column(lambda n: errors(R, d, h, n, METRICS.index(m)), PREDICTORS) for d in (T, C) for m in ("FDE", "ADE_turn45", "altitude") for h in (30, 60)]
     rows = [n for n in PREDICTORS if "rate" not in n] + ["TSMixer"]
     out["Table 5"] = [column(lambda n: errors(X, d, h, n, 0), rows) for d in (C, T) for h in H]
@@ -97,6 +101,21 @@ def main():
             best, q = min(PREDICTORS, key=lambda n: get(n).mean()), holm({n: p_value(get(n), get(OURS)) for n in PREDICTORS + ["Constant velocity", "Constant acceleration"]})
             print(f"{d:15s} H{h:<3d} KineMixer {get(OURS).mean():6.1f}  best other predictor {best:28s} {get(best).mean():6.1f}  "
                   f"{100 * (get(OURS).mean() / get(best).mean() - 1):+6.1f}%" + ("  not significant" if q[best] > .05 else ""))
+
+    # the same comparison per aircraft and per training run
+    run = lambda d, h, n, s: aircraft_errors(R[f"{d}|{h}|{source(n, d, h)}|{s}"][0], R[f"{d}|{h}|count"][0]).mean()
+    print("\nmean difference to the best other predictor, 95% interval over 20,000 resamples of the aircraft; least accurate run of the model against the best run of any other predictor")
+    for d in (T, C, N):
+        for h in H:
+            other = {n: errors(R, d, h, n, 0) for n in PREDICTORS}
+            best = min(other, key=lambda n: other[n].mean())
+            draw = np.random.default_rng(0).integers(0, len(other[best]), (20000, len(other[best])))
+            for name in (OURS, "KineMixer (position)"):
+                mine = errors(R, d, h, name, 0)
+                low, high = np.percentile((mine - other[best])[draw].mean(1), [2.5, 97.5])
+                q = max(holm({n: p_value(v, mine) for n, v in other.items()}).values())
+                print(f"{d:15s} H{h:<3d} {name:21s} {mine.mean() - other[best].mean():+6.1f} m [{low:+6.1f}, {high:+6.1f}]  largest corrected p {q:.1e}  "
+                      f"runs {max(run(d, h, name, s) for s in SEEDS):6.1f} against {min(run(d, h, n, s) for n in PREDICTORS for s in SEEDS):6.1f}")
     for name in ("KineMixer (position)", "TSMixer", "Transformer", "Transformer (relative position, velocity)"):
         print(f"nantes, KineMixer against {name}: " + "  ".join(f"H{h} {100 * (errors(R, N, h, OURS, 0).mean() / errors(R, N, h, name, 0).mean() - 1):+.1f}%" for h in H))
     print(f"\n{cells - wrong} of {cells} printed cells reproduced")

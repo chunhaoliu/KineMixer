@@ -16,10 +16,11 @@ def main():
     p = arguments(__doc__)
     p.add_argument("--datasets", nargs="*", choices=ALL, default=ALL)
     a = p.parse_args()
-    comparison = Comparison("per_aircraft.npz")
+    comparison, origin = Comparison("per_aircraft.npz"), Comparison("received_origin.npz")
     for dataset in a.datasets:
         test = Windows(a.data / dataset, "test")
         history = test.history()
+        last = test.received[test.start + 59][:, None]      # the last history position was received
         for horizon in HORIZONS:
             truth, mask = test.target(horizon), test.target_mask(horizon)
             jobs = [(c["name"], c["seed"], lambda c=c: predict(load(c, a.device), test, history, a.device))
@@ -32,6 +33,9 @@ def main():
                 fde, m = per_aircraft(error[:, -1:], mask[:, -1:], test.aircraft)
                 released = comparison.released[f"{dataset}|{horizon}|{name}|{seed}"][:2]
                 d = np.max(np.abs(np.stack([ade, fde]) - released) / np.maximum(released, 1.))
+                key = f"{dataset}|{horizon}|{name}|{seed}"
+                if key in origin.released:
+                    d = max(d, origin.check(key, per_aircraft(error, mask & last, test.aircraft)[0][None]))
                 comparison.worst = max(comparison.worst, d)
                 print(f"{dataset:15s} H{horizon:<3d} {name:45s} seed {seed:<4d} ADE {aircraft_errors(ade, n).mean():7.1f}  "
                       f"FDE {aircraft_errors(fde, m).mean():7.1f}  difference {d:.0e}", flush=True)
